@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jarva – Editor de vídeo grátis</title>
-<meta name="description" content="Editor de vídeo grátis para Windows: legendas automáticas, cortes com IA, músicas, efeitos e exportação para TikTok, Reels e YouTube.">
+<meta name="description" content="Editor de vídeo grátis para Windows com o JARVA ASSIST: diga como quer o vídeo e ele edita. Legendas automáticas, cortes, música, remover fundo e limpar a voz com IA no seu PC.">
 <meta property="og:title" content="Jarva – Editor de vídeo grátis">
-<meta property="og:description" content="Legendas automáticas, cortes com IA e vídeos prontos para TikTok, Reels e YouTube.">
-<meta property="og:image" content="editor.jpg">
+<meta property="og:description" content="Legendas automáticas, cortes com IA e vídeos prontos para as redes sociais e o YouTube.">
+<meta property="og:image" content="demo.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,11 +33,12 @@ header.top nav a:hover{color:var(--fg)}
 .dl-sub{margin-top:12px;font-size:13.5px;color:var(--muted)}
 .dl-sub a{color:var(--muted)}
 .shot{margin:44px auto 0;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);max-width:1080px}
-.shot img{display:block;width:100%;height:auto}
+.shot img,.shot video{display:block;width:100%;height:auto;background:#000}
+.shot-cap{font-size:13.5px;color:var(--muted);margin:12px 0 0}
 section{padding:64px 0}
 h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
 .lead{color:var(--muted);margin:0 0 32px;max-width:640px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
 .card h3{margin:12px 0 6px;font-size:17px}
 .card p{margin:0;color:var(--muted);font-size:14.5px}
@@ -86,28 +87,32 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
  </header>
 
  <div class="hero">
-  <h1>Edite vídeos de um jeito fácil.<br>De graça.</h1>
-  <p>Legendas automáticas, cortes com IA, músicas e efeitos. Faça vídeos prontos para TikTok, Reels e YouTube no seu computador.</p>
+  <h1>Diga como quer o vídeo.<br>O Jarva edita.</h1>
+  <p>Editor de vídeo grátis com o <b>JARVA ASSIST</b>: fale ou escreva “corta as pausas, legenda amarela e música animada” e pronto. Tudo roda no seu PC, sem marca d’água.</p>
   <a class="dl" id="dl" href="https://github.com/andersonvitorandrade2001-lgtm/jarva-versoes/releases/latest">
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
    <span>Baixar para Windows</span>
   </a>
   <div class="dl-sub" id="dlSub">Grátis · Windows 10 e 11 · se atualiza sozinho</div>
-  <div class="shot"><img src="editor.jpg" alt="Tela do Jarva: biblioteca de mídia, preview do vídeo e timeline" width="1440" height="900"></div>
+  <div class="shot"><video src="demo.mp4" poster="demo.jpg" autoplay muted loop playsinline width="1280" height="800" aria-label="Demonstração: o JARVA ASSIST recebe o pedido, corta as pausas, coloca legendas amarelas e música, e o vídeo toca com as legendas"></video></div>
+  <p class="shot-cap">Demonstração real: um pedido escrito e o JARVA ASSIST faz o resto em segundos.</p>
  </div>
 </div>
 
 <section id="recursos">
  <div class="wrap">
-  <h2>Tudo o que você precisa para editar</h2>
+  <h2>Tudo o que você precisa, sem complicação</h2>
   <p class="lead">Feito para quem não é profissional: abriu, arrastou os vídeos e começou.</p>
   <div class="grid">
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg></div><h3>Legendas automáticas</h3><p>O Jarva escuta o vídeo e escreve as legendas, palavra por palavra, no estilo TikTok.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>Edição com IA</h3><p>Tira as pausas e os "éé", dá zoom nas partes fortes e deixa o vídeo no ritmo certo.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div><h3>Músicas e efeitos</h3><p>Músicas prontas, cortes na batida, efeitos de voz, narração pelo microfone e figurinhas.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18" opacity=".5"/></svg></div><h3>Cores e filtros</h3><p>Filtros prontos e rodas de cor para deixar o vídeo com a cara que você quer.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Vídeos do celular</h3><p>Abre vídeos do iPhone e do Android (até HDR e em pé) e fotos HEIC, sem converter antes.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></div><h3>Salva sozinho</h3><p>Tudo é salvo enquanto você edita. Se o PC desligar, o projeto volta como estava.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>JARVA ASSIST</h3><p>Um assistente que edita por você. Fale pelo microfone ou escreva, e ele corta, coloca legenda, música, cor e transições.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></svg></div><h3>Aprende com você</h3><p>Ensine “quando eu disser modo treino, faça…” e ele lembra. Também aprende o estilo de um vídeo que você gosta.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg></div><h3>Legendas automáticas</h3><p>Palavra por palavra, em segundos, até com barulho de fundo. Também em inglês.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12a3 3 0 1 0 3 3V7l8-2"/><circle cx="17" cy="15" r="3"/></svg></div><h3>Cortes inteligentes</h3><p>Tira as pausas e os “ãh”, corta onde você mandar e dá zoom nos cortes.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18" opacity=".6"/></svg></div><h3>Remove o fundo</h3><p>A IA recorta a pessoa sem tela verde. Coloque qualquer fundo atrás.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M7 8v8M11 5v14M15 8v8M19 11v2"/></svg></div><h3>Voz limpa</h3><p>Tira barulho de vento, ventilador e chiado da gravação.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div><h3>Música e voz</h3><p>Músicas livres de direitos, cortes na batida e voz a partir de texto.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Vídeos do celular</h3><p>Abre vídeos do iPhone e do Android (até HDR e em pé) e fotos HEIC.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></div><h3>Nunca perde nada</h3><p>Salva sozinho, guarda cópia em Documentos e conserta problemas sozinho.</p></div>
   </div>
  </div>
 </section>
@@ -150,7 +155,8 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   <h2>Dúvidas</h2>
   <p class="lead">As perguntas mais comuns.</p>
   <details><summary>É grátis mesmo?</summary><p>Sim. Sem marca d'água, sem limite de vídeos e sem pedir cartão.</p></details>
-  <details><summary>Precisa de internet?</summary><p>Não para editar. A internet é usada só para baixar as atualizações e, na primeira vez, o modelo das legendas automáticas.</p></details>
+  <details><summary>Precisa de internet?</summary><p>Não para editar. A IA (legendas, assistente, remover fundo) roda no seu PC. A internet é usada só para as atualizações e, na primeira vez, para baixar o modelo das legendas.</p></details>
+  <details><summary>O JARVA ASSIST manda meus vídeos para algum lugar?</summary><p>Não. Ele entende o pedido e edita no seu computador. O que ele aprende com você também fica só no seu PC.</p></details>
   <details><summary>Como recebo as versões novas?</summary><p>Sozinho. Quando sai uma versão nova, o Jarva baixa em segundo plano e pergunta se pode reiniciar. Seu projeto fica salvo.</p></details>
   <details><summary>Funciona no Mac ou no celular?</summary><p>Por enquanto, só no Windows 10 e 11.</p></details>
   <details><summary>Meus vídeos vão para algum lugar?</summary><p>Não. Tudo fica no seu computador, até as legendas automáticas são feitas nele.</p></details>
