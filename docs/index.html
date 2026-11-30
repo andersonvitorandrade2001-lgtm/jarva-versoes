@@ -34,7 +34,14 @@ header.top nav a:hover{color:var(--fg)}
 .dl-sub a{color:var(--muted)}
 .shot{margin:44px auto 0;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);max-width:1080px}
 .shot img,.shot video{display:block;width:100%;height:auto;background:#000}
-.shot-cap{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+.steps3{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 14px;margin:22px auto 0;max-width:900px}
+.step3{display:flex;align-items:center;gap:10px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 16px 9px 9px;font-size:14.5px;font-weight:600}
+.step3 .n{width:28px;height:28px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+.step3 em{font-style:normal;color:var(--muted);font-weight:500}
+.arrow3{color:var(--line2);font-size:18px}
+.hero .shot-cap{font-size:13px;color:var(--muted);margin:14px auto 0;max-width:none;display:flex;align-items:center;justify-content:center;gap:8px}
+.hero .shot-cap .dot{width:7px;height:7px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 3px rgba(229,72,77,.2)}
+@media (max-width:760px){.arrow3{display:none}.step3{width:100%;max-width:340px}}
 section{padding:64px 0}
 h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
 .lead{color:var(--muted);margin:0 0 32px;max-width:640px}
@@ -95,7 +102,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   </a>
   <div class="dl-sub" id="dlSub">Grátis · Windows 10 e 11 · se atualiza sozinho</div>
   <div class="shot"><video src="demo.mp4" poster="demo.jpg" autoplay muted loop playsinline width="1280" height="800" aria-label="Demonstração: o JARVA ASSIST recebe o pedido, corta as pausas, coloca legendas amarelas e música, e o vídeo toca com as legendas"></video></div>
-  <p class="shot-cap">Demonstração real: um pedido escrito e o JARVA ASSIST faz o resto em segundos.</p>
+  <div class="steps3" aria-label="Como funciona">
+   <div class="step3"><span class="n">1</span><span>Você pede <em>“corta as pausas, legenda e música”</em></span></div>
+   <span class="arrow3" aria-hidden="true">→</span>
+   <div class="step3"><span class="n">2</span><span>O JARVA ASSIST edita</span></div>
+   <span class="arrow3" aria-hidden="true">→</span>
+   <div class="step3"><span class="n">3</span><span>Pronto em segundos</span></div>
+  </div>
+  <p class="shot-cap"><span class="dot" aria-hidden="true"></span>Demonstração real, gravada no Jarva, sem cortes</p>
  </div>
 </div>
 
