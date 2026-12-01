@@ -9,10 +9,16 @@
 <meta property="og:description" content="Legendas automáticas, cortes com IA e vídeos prontos para as redes sociais e o YouTube.">
 <meta property="og:image" content="demo.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Segurança: a página só roda o script dela mesma e só conversa com o GitHub (para achar o instalador mais novo) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <style>
+/* fonte guardada no próprio site (nada é baixado do Google) */
+@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url(manrope-400.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url(manrope-500.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url(manrope-600.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url(manrope-700.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:800;font-display:swap;src:url(manrope-800.woff2) format('woff2')}
 :root{--bg:#0a0a0b;--panel:#131315;--panel2:#1a1a1d;--line:#26262a;--line2:#3a3a40;--fg:#fafafa;--muted:#a1a1aa;--radius:14px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -189,20 +195,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 
 <div class="wrap"><footer><span>Jarva · editor de vídeo</span><span id="ver"></span></footer></div>
 
-<script>
-// pega o instalador da versão mais nova direto das Releases (se falhar, o botão abre a página das Releases)
-fetch('https://api.github.com/repos/andersonvitorandrade2001-lgtm/jarva-versoes/releases/latest')
- .then(r => r.ok ? r.json() : Promise.reject())
- .then(rel => {
-  const exe = (rel.assets || []).find(a => /\.exe$/i.test(a.name));
-  if (!exe) return;
-  for (const id of ['dl', 'dl2']) document.getElementById(id).href = exe.browser_download_url;
-  const v = String(rel.tag_name || '').replace(/^v/, '');
-  const mb = Math.round(exe.size / 1048576);
-  document.getElementById('dlSub').textContent = `Versão ${v} · ${mb} MB · Windows 10 e 11 · grátis`;
-  document.getElementById('ver').textContent = `Versão ${v}`;
- })
- .catch(() => {});
-</script>
+<script src="app.js"></script>
 </body>
 </html>
